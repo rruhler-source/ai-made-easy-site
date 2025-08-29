@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../task-manager-frontend"
+		},
+		{
+			"path": "../../task-manager-backend"
+		},
+		{
+			"path": "../../portfolio-site"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
